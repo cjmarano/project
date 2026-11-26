@@ -1,0 +1,5 @@
+#+title:      Story One
+#+date:       [2026-11-26 Thu 01:58]
+#+filetags:   :story:
+#+identifier: 20261126T015825
+
