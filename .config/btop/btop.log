@@ -1,0 +1,36 @@
+
+2024/12/14 (16:11:11) | ===> btop++ v.1.4.0
+2024/12/14 (16:11:11) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2024/12/14 (16:11:11) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2024/12/14 (16:11:11) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2024/12/14 (16:11:11) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/02/21 (16:17:16) | ===> btop++ v.1.4.0
+2025/02/21 (16:17:16) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2025/02/21 (16:17:16) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2025/02/21 (16:17:16) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2025/02/21 (16:17:16) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/18 (20:52:56) | ===> btop++ v.1.4.0
+2025/03/18 (20:52:56) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2025/03/18 (20:52:56) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2025/03/18 (20:52:56) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2025/03/18 (20:52:56) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/19 (16:35:41) | ===> btop++ v.1.4.0
+2025/03/19 (16:35:41) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2025/03/19 (16:35:41) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2025/03/19 (16:35:41) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2025/03/19 (16:35:41) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/19 (22:31:35) | ===> btop++ v.1.4.0
+2025/03/19 (22:31:35) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2025/03/19 (22:31:35) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2025/03/19 (22:31:35) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2025/03/19 (22:31:35) | WARNING: Intel GPU: Failed to initialize PMU
+
+2025/03/26 (16:06:28) | ===> btop++ v.1.4.0
+2025/03/26 (16:06:28) | WARNING: NVML: Failed to get maximum GPU power draw, defaulting to 225W: Not Supported
+2025/03/26 (16:06:28) | WARNING: NVML: Failed to get maximum GPU temperature, defaulting to 110°C: Not Supported
+2025/03/26 (16:06:28) | WARNING: NVML: Failed to get GPU power usage: Not Supported
+2025/03/26 (16:06:28) | WARNING: Intel GPU: Failed to initialize PMU

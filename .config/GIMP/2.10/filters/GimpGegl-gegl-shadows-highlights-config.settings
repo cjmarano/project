@@ -1,0 +1,50 @@
+# settings
+
+(GimpGegl-gegl-shadows-highlights-config "2026-10-30 19:08:46"
+    (time 1793401726)
+    (gimp-region drawable)
+    (shadows 10)
+    (highlights 51)
+    (whitepoint 0)
+    (radius 100)
+    (compress 50)
+    (shadows-ccorrect 100)
+    (highlights-ccorrect 81))
+(GimpGegl-gegl-shadows-highlights-config "2026-10-30 17:35:05"
+    (time 1793396105)
+    (shadows 2)
+    (highlights 42)
+    (whitepoint 0.33000000000000013)
+    (radius 100)
+    (compress 50)
+    (shadows-ccorrect 100)
+    (highlights-ccorrect 50))
+(GimpGegl-gegl-shadows-highlights-config "2026-10-25 21:38:31"
+    (time 1792978711)
+    (shadows 76)
+    (highlights 54)
+    (whitepoint 1.6100000000000012)
+    (radius 100)
+    (compress 50)
+    (shadows-ccorrect 100)
+    (highlights-ccorrect 50))
+(GimpGegl-gegl-shadows-highlights-config "2026-08-16 22:02:02"
+    (time 1786932122)
+    (shadows 0)
+    (highlights -11)
+    (whitepoint -0.27000000000000007)
+    (radius 100)
+    (compress 50)
+    (shadows-ccorrect 100)
+    (highlights-ccorrect 50))
+(GimpGegl-gegl-shadows-highlights-config "2026-08-16 22:00:16"
+    (time 1786932016)
+    (shadows 53)
+    (highlights 0)
+    (whitepoint -0.42000000000000021)
+    (radius 100)
+    (compress 50)
+    (shadows-ccorrect 100)
+    (highlights-ccorrect 24))
+
+# end of settings

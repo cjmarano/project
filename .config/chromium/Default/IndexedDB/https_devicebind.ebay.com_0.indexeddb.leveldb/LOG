@@ -1,0 +1,6 @@
+2024/01/08-15:42:01.311 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_devicebind.ebay.com_0.indexeddb.leveldb since it was missing.
+2024/01/08-15:42:01.318 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_devicebind.ebay.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/08-15:42:03.833 6612d Level-0 table #5: started
+2024/01/08-15:42:03.837 6612d Level-0 table #5: 1216 bytes OK
+2024/01/08-15:42:03.842 6612d Delete type=0 #3
+2024/01/08-15:42:03.842 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

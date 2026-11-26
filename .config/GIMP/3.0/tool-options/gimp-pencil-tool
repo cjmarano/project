@@ -1,0 +1,21 @@
+# GIMP gimp-pencil-tool options
+
+(foreground
+    (color "R'G'B'A u8" 4 "\321\211\237\377" 0))
+(background
+    (color "HSVA float" 16 "\216\343x\77\325\73\351\76\227\320h\77\0\0\200\77" 0))
+(brush "2. Hardness 025")
+(dynamics "Pressure Size")
+(pattern "Pine")
+(gradient "Custom")
+(palette "Default")
+(brush-size 25)
+(brush-aspect-ratio -0.099999999999999978)
+(brush-angle -1.6000000000000003)
+(brush-spacing 0.050000000000000003)
+(brush-hardness 0.25)
+(fade-repeat triangular)
+(fade-unit centimeters)
+(gradient-blend-color-space cie-lab)
+
+# end of gimp-pencil-tool options

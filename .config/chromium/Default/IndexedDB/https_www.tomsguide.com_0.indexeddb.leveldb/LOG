@@ -1,0 +1,6 @@
+2024/01/05-15:31:27.802 6612d Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_www.tomsguide.com_0.indexeddb.leveldb since it was missing.
+2024/01/05-15:31:27.809 6612d Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.tomsguide.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/05-15:32:38.983 6612d Level-0 table #5: started
+2024/01/05-15:32:38.987 6612d Level-0 table #5: 54467 bytes OK
+2024/01/05-15:32:38.990 6612d Delete type=0 #3
+2024/01/05-15:32:38.991 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

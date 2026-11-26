@@ -1,0 +1,19 @@
+2024/01/10-16:00:31.922 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/WebStorage/1104/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2024/01/10-16:00:31.922 6612c Recovering log #3
+2024/01/10-16:00:31.922 6612c Reusing old log /home/plucky/.config/chromium/Default/WebStorage/1104/IndexedDB/indexeddb.leveldb/000003.log 
+2024/01/10-16:00:31.956 66139 Level-0 table #5: started
+2024/01/10-16:00:31.959 66139 Level-0 table #5: 8623 bytes OK
+2024/01/10-16:00:31.963 66139 Delete type=0 #3
+2024/01/10-16:00:31.964 6612d Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
+2024/01/10-16:00:38.951 6612d Level-0 table #7: started
+2024/01/10-16:00:38.955 6612d Level-0 table #7: 7501 bytes OK
+2024/01/10-16:00:38.961 6612d Delete type=0 #4
+2024/01/10-16:00:38.961 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2024/01/10-16:00:38.962 6612d Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00\x00`\xd4R\xcfxB\x00\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 261 : 1
+2024/01/10-16:00:38.962 6612d Compacting 1@1 + 1@2 files
+2024/01/10-16:00:38.966 6612d Generated table #8@1: 39 keys, 1051 bytes
+2024/01/10-16:00:38.967 6612d Compacted 1@1 + 1@2 files => 1051 bytes
+2024/01/10-16:00:38.971 6612d compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/01/10-16:00:38.972 6612d Delete type=2 #7
+2024/01/10-16:00:38.972 6612d Delete type=2 #5
+2024/01/10-16:00:38.972 6612d Manual compaction at level-1 from '\x00\x03\x01\x1f\x04\x03\x01\x03\x00N\x00E\x00W\x03\x00\x00\x00\x00\x00\x00L@\x03\x00\x00`\xd4R\xcfxB\x00\x03\x00\x00\x00\x00\x00\x00\xf0?' @ 261 : 1 .. (end); will stop at (end)

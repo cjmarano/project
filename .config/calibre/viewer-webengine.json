@@ -1,0 +1,389 @@
+{
+  "configure-viewer-toolbar-geometry": {
+    "__class__": "bytearray",
+    "__value__": "AdnQywADAAAAABCmAAAAwQAAEw8AAAMGAAAQpgAAAMEAABMPAAADBgAAAAAAAAAAB4AAABCmAAAAwQAAEw8AAAMG"
+  },
+  "geometry-of-main_window_geometry": {
+    "frame_geometry": {
+      "height": 805,
+      "width": 1257,
+      "x": 1931,
+      "y": 19
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 777,
+      "width": 1257,
+      "x": 1931,
+      "y": 47
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 777,
+      "width": 1257,
+      "x": 1931,
+      "y": 47
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAeLAAAAEwAADHMAAAM3AAAHiwAAAC8AAAxzAAADNwAAAAAAAAAABgAAAAeLAAAALwAADHMAAAM3"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 864,
+        "width": 1536,
+        "x": 1920,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Sharp Corporation",
+      "model": "",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 864,
+        "width": 1536
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3456,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-viewer_image_popup_geometry": {
+    "frame_geometry": {
+      "height": 129,
+      "width": 1125,
+      "x": 2148,
+      "y": 346
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 129,
+      "width": 1125,
+      "x": 2148,
+      "y": 346
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 129,
+      "width": 1125,
+      "x": 2148,
+      "y": 346
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAhkAAABWgAADMgAAAHaAAAIZAAAAVoAAAzIAAAB2gAAAAAAAAAABkAAAAhkAAABWgAADMgAAAHa"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 900,
+        "width": 1600,
+        "x": 1920,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Sharp Corporation",
+      "model": "",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 900,
+        "width": 1600
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3520,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "image_popup_fit_image": true,
+  "image_popup_zoom_factor": 3.0517578125,
+  "main_window_geometry": {
+    "__class__": "bytearray",
+    "__value__": "AdnQywADAAAAAAgBAAAATwAADRIAAAP9AAAIAQAAAG0AAA0SAAAD/QAAAAAAAAAAB4AAAAgBAAAAbQAADRIAAAP9"
+  },
+  "main_window_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAH9AAAAAgAAAAAAAAGCAAADhPwCAAAAAvsAAAAQAHQAbwBjAC0AZABvAGMAawAAAAAA/////wAAAJMA////+wAAABYAcwBlAGEAcgBjAGgALQBkAG8AYwBrAAAAAAD/////AAAAqAD///8AAAABAAACWAAAA0D8AgAAAAT7AAAAFgBsAG8AbwBrAHUAcAAtAGQAbwBjAGsAAAAAAP////8AAACWAP////sAAAAcAGIAbwBvAGsAbQBhAHIAawBzAC0AZABvAGMAawAAAAAAAAADQAAAAQ8A////+wAAABwAaQBuAHMAcABlAGMAdABvAHIALQBkAG8AYwBrAAAAAAD/////AAAAGAD////7AAAAHgBoAGkAZwBoAGwAaQBnAGgAdABzAC0AZABvAGMAawAAAAAA/////wAAAOoA////AAAE6QAAAwkAAAAEAAAABAAAAAgAAAAI/AAAAAEAAAAAAAAAAQAAAB4AYQBjAHQAaQBvAG4AcwBfAHQAbwBvAGwAYgBhAHICAAAAAP////8AAAAAAAAAAA=="
+  },
+  "old_prefs_migrated": true,
+  "saved-search-settings": {
+    "i let him live": {
+      "case_sensitive": false,
+      "mode": "normal"
+    },
+    "skirt": {
+      "case_sensitive": false,
+      "mode": "normal"
+    },
+    "tobacco": {
+      "case_sensitive": false,
+      "mode": "normal"
+    }
+  },
+  "session_data": {
+    "base_font_size": 26,
+    "book_scrollbar": false,
+    "controls_help_shown_count": 2,
+    "current_color_scheme": "black",
+    "footer": {
+      "right": "progress"
+    },
+    "header": {},
+    "hide_tooltips": null,
+    "lines_per_sec_auto": 0.5499999999999996,
+    "paged_margin_clicks_scroll_by_screen": false,
+    "paged_wheel_scrolls_by_screen": true,
+    "read_mode": "paged",
+    "skipped_dialogs": {},
+    "standalone_font_settings": {
+      "minimum_font_size": 12,
+      "mono_family": "DejaVu Sans Mono",
+      "sans_family": "DejaVu Sans",
+      "serif_family": "DejaVu Serif"
+    },
+    "standalone_misc_settings": {
+      "auto_hide_mouse": false,
+      "remember_window_geometry": true,
+      "restore_docks": false,
+      "show_actions_toolbar_in_fullscreen": true,
+      "singleinstance": true
+    },
+    "standalone_recently_opened": [
+      {
+        "authors": [
+          "Martha Wells"
+        ],
+        "key": "/home/plucky/Calibre Library/Martha Wells/Fugitive Telemetry_ 6 (The Murderbot Diaries) (7190)/Fugitive Telemetry_ 6 (The Murderbot Diari - Martha Wells.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Martha Wells/Fugitive Telemetry_ 6 (The Murderbot Diaries) (7190)/Fugitive Telemetry_ 6 (The Murderbot Diari - Martha Wells.mobi",
+        "timestamp": "2026-11-04T02:08:55.306Z",
+        "title": "Fugitive Telemetry: 6 (The Murderbot Diaries)"
+      },
+      {
+        "authors": [
+          "The Return of Nathan Brazil"
+        ],
+        "key": "/home/plucky/Calibre Library/The Return of Nathan Brazil/Jack L. Chalker - WOS 4 (546)/Jack L. Chalker - WOS 4 - The Return of Nathan Brazil.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/The Return of Nathan Brazil/Jack L. Chalker - WOS 4 (546)/Jack L. Chalker - WOS 4 - The Return of Nathan Brazil.mobi",
+        "timestamp": "2026-10-24T19:56:38.512Z",
+        "title": "Jack L. Chalker - WOS 4"
+      },
+      {
+        "authors": [
+          "Exiles at the Well of Souls"
+        ],
+        "key": "/home/plucky/Calibre Library/Exiles at the Well of Souls/file____F__rah_Jack%20L.%20Chalker_Chalker,%20Jack%20L%20-%20Well%20of%20Souls%2002%20-%20Exile (545)/file____F__rah_Jack%20L.%20Chalker_Chalker - Exiles at the Well of Souls.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Exiles at the Well of Souls/file____F__rah_Jack%20L.%20Chalker_Chalker,%20Jack%20L%20-%20Well%20of%20Souls%2002%20-%20Exile (545)/file____F__rah_Jack%20L.%20Chalker_Chalker - Exiles at the Well of Souls.mobi",
+        "timestamp": "2026-10-19T23:58:34.185Z",
+        "title": "file:///F|/rah/Jack%20L.%20Chalker/Chalker,%20Jack%20L%20-%20Well%20of%20Souls%2002%20-%20Exiles%20at%20the%20Well%20of%20Souls.TXT"
+      },
+      {
+        "authors": [
+          "Citizen of the Galaxy"
+        ],
+        "key": "/home/plucky/.cache/.fr-253PU3/Robert A. Heinlein  KINDLE/Robert A. Heinlein - Citizen of the Galaxy.mobi",
+        "pathtoebook": "/home/plucky/.cache/.fr-253PU3/Robert A. Heinlein  KINDLE/Robert A. Heinlein - Citizen of the Galaxy.mobi",
+        "timestamp": "2026-09-06T05:52:44.922Z",
+        "title": "Robert A. Heinlein"
+      },
+      {
+        "authors": [
+          "Paradox Alley"
+        ],
+        "key": "/home/plucky/Calibre Library/Paradox Alley/file____G__Program%20Files_eMule_Incoming_John%20DeChancie%20-%20Paradox%20Alley.txt (2362)/file____G__Program%20Files_eMule_Incoming_ - Paradox Alley.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Paradox Alley/file____G__Program%20Files_eMule_Incoming_John%20DeChancie%20-%20Paradox%20Alley.txt (2362)/file____G__Program%20Files_eMule_Incoming_ - Paradox Alley.mobi",
+        "timestamp": "2026-08-05T01:37:59.970Z",
+        "title": "file:///G|/Program%20Files/eMule/Incoming/John%20DeChancie%20-%20Paradox%20Alley.txt"
+      },
+      {
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "key": "/home/plucky/Calibre Library/Roger Zelazny/Nine Princes in Amber (1255)/Nine Princes in Amber - Roger Zelazny.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Roger Zelazny/Nine Princes in Amber (1255)/Nine Princes in Amber - Roger Zelazny.epub",
+        "timestamp": "2026-07-13T00:24:26.536Z",
+        "title": "Nine Princes in Amber"
+      },
+      {
+        "authors": [
+          "Roger Zelazny",
+          "Ron Walotsky"
+        ],
+        "key": "/home/plucky/Calibre Library/Roger Zelazny/The First Chronicles of Amber_ Nine Princes in Amber, the Guns of Avalon, Sign of the Unicorn, (1263)/The First Chronicles of Amber_ Nine Prince - Roger Zelazny.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Roger Zelazny/The First Chronicles of Amber_ Nine Princes in Amber, the Guns of Avalon, Sign of the Unicorn, (1263)/The First Chronicles of Amber_ Nine Prince - Roger Zelazny.epub",
+        "timestamp": "2026-07-13T00:23:10.077Z",
+        "title": "The First Chronicles of Amber: Nine Princes in Amber, the Guns of Avalon, Sign of the Unicorn, the Hand of Oberon, the Courts of Chaos"
+      },
+      {
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "key": "/home/plucky/Calibre Library/Roger Zelazny/The Guns of Avalon (1264)/The Guns of Avalon - Roger Zelazny.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Roger Zelazny/The Guns of Avalon (1264)/The Guns of Avalon - Roger Zelazny.epub",
+        "timestamp": "2026-07-13T00:21:57.411Z",
+        "title": "The Guns of Avalon"
+      },
+      {
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "key": "/home/plucky/Calibre Library/Roger Zelazny/The Hand of Oberon (1261)/The Hand of Oberon - Roger Zelazny.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Roger Zelazny/The Hand of Oberon (1261)/The Hand of Oberon - Roger Zelazny.epub",
+        "timestamp": "2026-07-13T00:21:07.110Z",
+        "title": "The Hand of Oberon"
+      },
+      {
+        "authors": [
+          "Prologue to the Trumps of Doom"
+        ],
+        "key": "/home/plucky/Calibre Library/Prologue to the Trumps of Doom/Roger Zelazny (1254)/Roger Zelazny - Prologue to the Trumps of Doom.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Prologue to the Trumps of Doom/Roger Zelazny (1254)/Roger Zelazny - Prologue to the Trumps of Doom.mobi",
+        "timestamp": "2026-07-13T00:19:48.425Z",
+        "title": "Roger Zelazny"
+      },
+      {
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "key": "/home/plucky/Calibre Library/Roger Zelazny/Sign of Chaos (1258)/Sign of Chaos - Roger Zelazny.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Roger Zelazny/Sign of Chaos (1258)/Sign of Chaos - Roger Zelazny.epub",
+        "timestamp": "2026-07-13T00:19:11.383Z",
+        "title": "Sign of Chaos"
+      },
+      {
+        "authors": [
+          "Roger Zelazny"
+        ],
+        "key": "/home/plucky/Calibre Library/Roger Zelazny/Trumps of Doom (1256)/Trumps of Doom - Roger Zelazny.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Roger Zelazny/Trumps of Doom (1256)/Trumps of Doom - Roger Zelazny.epub",
+        "timestamp": "2026-07-13T00:18:25.686Z",
+        "title": "Trumps of Doom"
+      },
+      {
+        "authors": [
+          "Colin Kapp"
+        ],
+        "key": "/home/plucky/Calibre Library/Colin Kapp/The Pattern of Chaos (424)/The Pattern of Chaos - Colin Kapp.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Colin Kapp/The Pattern of Chaos (424)/The Pattern of Chaos - Colin Kapp.mobi",
+        "timestamp": "2026-07-12T19:26:50.118Z",
+        "title": "The Pattern of Chaos"
+      },
+      {
+        "authors": [
+          "harry kruiswijk"
+        ],
+        "key": "/home/plucky/Calibre Library/harry kruiswijk/Fritz Leiber - The Big Time (429)/Fritz Leiber - The Big Time - harry kruiswijk.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/harry kruiswijk/Fritz Leiber - The Big Time (429)/Fritz Leiber - The Big Time - harry kruiswijk.epub",
+        "timestamp": "2026-07-12T19:18:36.983Z",
+        "title": "Fritz Leiber - The Big Time"
+      },
+      {
+        "authors": [
+          "Lord Darcy"
+        ],
+        "key": "/home/plucky/Calibre Library/Lord Darcy/Randall Garrett (1588)/Randall Garrett - Lord Darcy.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Lord Darcy/Randall Garrett (1588)/Randall Garrett - Lord Darcy.mobi",
+        "timestamp": "2026-07-12T01:49:38.374Z",
+        "title": "Randall Garrett"
+      },
+      {
+        "authors": [
+          "Startide Rising"
+        ],
+        "key": "/home/plucky/Calibre Library/Startide Rising/David Brin - Uplift 2 (1106)/David Brin - Uplift 2 - Startide Rising.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Startide Rising/David Brin - Uplift 2 (1106)/David Brin - Uplift 2 - Startide Rising.epub",
+        "timestamp": "2026-07-12T01:35:00.616Z",
+        "title": "David Brin - Uplift 2"
+      },
+      {
+        "authors": [
+          "harry kruiswijk"
+        ],
+        "key": "/home/plucky/Calibre Library/harry kruiswijk/Bruce Sterling - Heavy Weather (1355)/Bruce Sterling - Heavy Weather - harry kruiswijk.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/harry kruiswijk/Bruce Sterling - Heavy Weather (1355)/Bruce Sterling - Heavy Weather - harry kruiswijk.mobi",
+        "timestamp": "2026-07-11T23:38:34.418Z",
+        "title": "Bruce Sterling - Heavy Weather"
+      },
+      {
+        "key": "/home/plucky/Software/emacs-lisp-elements/README.md",
+        "pathtoebook": "/home/plucky/Software/emacs-lisp-elements/README.md",
+        "timestamp": "2026-05-22T23:59:22.688Z",
+        "title": "README"
+      },
+      {
+        "authors": [
+          "Glory Road"
+        ],
+        "key": "/home/plucky/Calibre Library/Glory Road/Robert A Heinlein (7189)/Robert A Heinlein - Glory Road.epub",
+        "pathtoebook": "/home/plucky/Calibre Library/Glory Road/Robert A Heinlein (7189)/Robert A Heinlein - Glory Road.epub",
+        "timestamp": "2025-12-05T05:18:32.926Z",
+        "title": "Robert A Heinlein"
+      },
+      {
+        "authors": [
+          "Gulf"
+        ],
+        "key": "/home/plucky/Calibre Library/Gulf/Robert A. Heinlein (1496)/Robert A. Heinlein - Gulf.mobi",
+        "pathtoebook": "/home/plucky/Calibre Library/Gulf/Robert A. Heinlein (1496)/Robert A. Heinlein - Gulf.mobi",
+        "timestamp": "2025-12-05T05:08:02.737Z",
+        "title": "Robert A. Heinlein"
+      },
+      {
+        "authors": [
+          "Gangdom's Doom"
+        ],
+        "key": "/home/plucky/E_books/Maxwell Grant/Maxwell Grant - The Shadow/Maxwell Grant - The Shadow - 005 - Gangdom's Doom.pdf",
+        "pathtoebook": "/home/plucky/E_books/Maxwell Grant/Maxwell Grant - The Shadow/Maxwell Grant - The Shadow - 005 - Gangdom's Doom.pdf",
+        "timestamp": "2025-09-26T01:06:33.892Z",
+        "title": "Maxwell Grant - The Shadow - 005"
+      },
+      {
+        "authors": [
+          "The Red Menace"
+        ],
+        "key": "/home/plucky/E_books/Maxwell Grant/Maxwell Grant - The Shadow/Maxwell Grant - The Shadow - 004 - The Red Menace.pdf",
+        "pathtoebook": "/home/plucky/E_books/Maxwell Grant/Maxwell Grant - The Shadow/Maxwell Grant - The Shadow - 004 - The Red Menace.pdf",
+        "timestamp": "2025-09-25T23:47:56.751Z",
+        "title": "Maxwell Grant - The Shadow - 004"
+      },
+      {
+        "authors": [
+          "Laughs"
+        ],
+        "key": "/home/plucky/E_books/Maxwell Grant/Maxwell Grant - The Shadow/Maxwell Grant - The Shadow - 003 - The The Shadow - Laughs.pdf",
+        "pathtoebook": "/home/plucky/E_books/Maxwell Grant/Maxwell Grant - The Shadow/Maxwell Grant - The Shadow - 003 - The The Shadow - Laughs.pdf",
+        "timestamp": "2025-09-17T00:28:08.151Z",
+        "title": "Maxwell Grant - The Shadow - 003 - The The Shadow"
+      },
+      {
+        "authors": [
+          "Laughs"
+        ],
+        "key": "/home/plucky/Calibre Library/Laughs/Maxwell Grant - The Shadow - 003 - The The Shadow (1895)/Maxwell Grant - The Shadow - 003 - The The - Laughs.pdf",
+        "pathtoebook": "/home/plucky/Calibre Library/Laughs/Maxwell Grant - The Shadow - 003 - The The Shadow (1895)/Maxwell Grant - The Shadow - 003 - The The - Laughs.pdf",
+        "timestamp": "2025-09-16T02:38:48.746Z",
+        "title": "Maxwell Grant - The Shadow - 003 - The The"
+      },
+      {
+        "authors": [
+          "The Eyes of the Shadow"
+        ],
+        "key": "/home/plucky/Calibre Library/The Eyes of the Shadow/Maxwell Grant - The Shadow - 002 (1918)/Maxwell Grant - The Shadow - 002 - The Eyes of the Shadow.pdf",
+        "pathtoebook": "/home/plucky/Calibre Library/The Eyes of the Shadow/Maxwell Grant - The Shadow - 002 (1918)/Maxwell Grant - The Shadow - 002 - The Eyes of the Shadow.pdf",
+        "timestamp": "2025-09-14T05:24:44.022Z",
+        "title": "Maxwell Grant - The Shadow - 002"
+      }
+    ]
+  },
+  "viewer-search-case-sensitive": false,
+  "viewer-search-mode": "normal"
+}

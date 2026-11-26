@@ -1,0 +1,17 @@
+# GIMP gimp-airbrush-tool options
+
+(foreground (color-rgb 1 1 1))
+(background (color-rgb 0 0 0))
+(opacity 0.59000000000000019)
+(paint-mode darken-only)
+(brush "2. Hardness 025")
+(dynamics "Dynamics Off")
+(gradient "FG to BG (RGB)")
+(palette "Default")
+(brush-size 5)
+(brush-spacing 0.050000000000000003)
+(brush-hardness 0.25)
+(brush-force 0.54300000000000004)
+(brush-view-size 39)
+
+# end of gimp-airbrush-tool options

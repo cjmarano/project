@@ -1,0 +1,71 @@
+[global_config]
+  enabled_plugins = LaunchpadBugURLHandler, LaunchpadCodeURLHandler, APTURLHandler, SaveLastSessionLayout, TerminatorThemes
+  always_split_with_profile = True
+[keybindings]
+[profiles]
+  [[default]]
+    background_color = "#282828"
+    backspace_binding = automatic
+    cursor_fg_color = "#3f3f3f"
+    cursor_bg_color = "#dcdccc"
+    font = Hack Nerd Font Mono 18
+    palette = "#4d4d4d:#705050:#60b48a:#f0dfaf:#506070:#dc8cc3:#8cd0d3:#dcdccc:#709080:#dca3a3:#c3bf9f:#e0cf9f:#94bff3:#ec93d3:#93e0e3:#ffffff"
+    login_shell = True
+    use_custom_command = True
+    custom_command = /home/linuxbrew/.linuxbrew/bin/zsh
+    use_system_font = False
+    title_transmit_bg_color = "#9a9996"
+    title_inactive_fg_color = "#3d3846"
+  [[MaterialDark]]
+    background_color = "#232322"
+    backspace_binding = automatic
+    cursor_fg_color = "#3f3f3f"
+    cursor_bg_color = "#16afca"
+    font = JetBrainsMono Nerd Font 18
+    foreground_color = "#e5e5e5"
+    palette = "#212121:#b7141f:#457b24:#f6981e:#134eb2:#560088:#0e717c:#efefef:#424242:#e83b3f:#7aba3a:#ffea2e:#54a4f3:#aa4dbc:#26bbd1:#d9d9d9"
+    login_shell = True
+    use_custom_command = True
+    custom_command = /home/linuxbrew/.linuxbrew/bin/zsh
+    use_system_font = False
+    title_transmit_bg_color = "#9a9996"
+    title_inactive_fg_color = "#3d3846"
+[layouts]
+  [[default]]
+    [[[child0]]]
+      type = Window
+      parent = ""
+      order = 0
+      position = 61:97
+      maximised = False
+      fullscreen = False
+      size = 1341, 758
+      title = plucky@Plucky:~
+      last_active_term = c97b42b5-c33d-48b0-9d73-282cb295628e
+      last_active_window = True
+    [[[terminal1]]]
+      type = Terminal
+      parent = child0
+      order = 0
+      profile = default
+      uuid = c97b42b5-c33d-48b0-9d73-282cb295628e
+  [[SaveLastSessionLayout]]
+    [[[child0]]]
+      type = Window
+      parent = ""
+      order = 0
+      position = 0:0
+      maximised = False
+      fullscreen = False
+      size = 1280, 680
+      title = plucky@Plucky:~
+      last_active_term = c97b42b5-c33d-48b0-9d73-282cb295628e
+      last_active_window = True
+    [[[terminal1]]]
+      type = Terminal
+      parent = child0
+      order = 0
+      profile = default
+      uuid = c97b42b5-c33d-48b0-9d73-282cb295628e
+      directory = /home/plucky
+[plugins]

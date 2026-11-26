@@ -1,0 +1,12 @@
+# settings
+
+(GimpGegl-gegl-saturation-config "2026-04-30 21:14:57"
+    (time 1777598097)
+    (scale 1)
+    (colorspace Native))
+(GimpGegl-gegl-saturation-config "2026-04-30 21:14:08"
+    (time 1777598048)
+    (scale 0.97199999999999986)
+    (colorspace Native))
+
+# end of settings

@@ -1,0 +1,7 @@
+T 1738704002 19*	Now talking on 22#linuxmint-help
+T 1738704002 22*	Topic for 22#linuxmint-help is: Welcome Mint Support |​ Some Mint questions and languages are welcome! Channel Rules: forums.linuxmint.com/viewtopic.php?t=421520 | https://nohello.net/ | Upgrade Instructions: https://goo.gl/kKiYXh
+T 1738704002 22*	Topic for 22#linuxmint-help set by 26zcot!~zcot@linuxmint/team/zcot (24Wed Nov 20 15:58:03 2024)
+T 1738704002 -18ChanServ-	[#linuxmint-help] Welcome to the #linuxmint-help tech support channel. Please see /topic listed below. If you need support, create a good problem statement to see if someone can offer direction.
+T 1738704014 18<slobodan18>	My second bug in first 10 days of using Mint 22.1 MATE
+T 1738704045 18<SimonNL18>	well done
+T 1738704052 18<slobodan18>	ha ha 

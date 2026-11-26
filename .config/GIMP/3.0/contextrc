@@ -1,0 +1,18 @@
+# GIMP user context
+
+(tool "gimp-smudge-tool")
+(paint-info "gimp-smudge")
+(foreground
+    (color "R'G'B'A u8" 4 "\321\211\237\377" 0))
+(background
+    (color "HSVA float" 16 "\216\343x\77\325\73\351\76\227\320h\77\0\0\200\77" 0))
+(brush "2. Hardness 025")
+(dynamics "Pressure Size")
+(mybrush "Standard")
+(pattern "Pine")
+(gradient "Custom")
+(palette "Default")
+(font "")
+(tool-preset "Virtual core pointer")
+
+# end of user context

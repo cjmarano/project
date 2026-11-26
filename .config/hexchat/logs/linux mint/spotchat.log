@@ -1,0 +1,80 @@
+**** BEGIN LOGGING AT Tue Feb  4 16:20:02 2025
+
+Feb 04 16:20:02 *	HOSTLEN=64 INVEX=I KEYLEN=32 KICKLEN=300 LINELEN=512 MAXLIST=I:100,b:100,e:100,g:100 MAXTARGETS=20 MODES=20 MONITOR=30 NAMELEN=130 NAMESX NETWORK=SpotChat NICKLEN=30 :are supported by this server
+Feb 04 16:20:02 *	OVERRIDE=O PREFIX=(Yqaohv)!~&@%+ REMOVE SAFELIST STATUSMSG=!~&@%+ TOPICLEN=330 UHNAMES USERLEN=10 USERMODES=,,s,BDHIORSTWcdghikorwxz VBANLIST VLIST=b WATCH=30 WHOX :are supported by this server
+Feb 04 16:20:02 *	There are 0 users and 258 invisible on 6 servers
+Feb 04 16:20:02 *	4 :operator(s) online
+Feb 04 16:20:02 *	1 :unknown connections
+Feb 04 16:20:02 *	65 :channels formed
+Feb 04 16:20:02 *	I have 254 clients and 1 servers
+Feb 04 16:20:02 *	Current local users: 254  Max: 270
+Feb 04 16:20:02 *	Current global users: 258  Max: 274
+Feb 04 16:20:02 *	lamia.uk.SpotChat.org message of the day
+Feb 04 16:20:02 *	              _____             __       __          __
+Feb 04 16:20:02 *	             / ___/____  ____  / /______/ /_  ____ _/ /_
+Feb 04 16:20:02 *	             \__ \/ __ \/ __ \/ __/ ___/ __ \/ __ `/ __/
+Feb 04 16:20:02 *	            ___/ / /_/ / /_/ / /_/ /__/ / / / /_/ / /_
+Feb 04 16:20:02 *	           /____/ .___/\____/\__/\___/_/ /_/\__,_/\__/
+Feb 04 16:20:02 *	               /__/
+Feb 04 16:20:02 *	                    http://spotchat.org/imprint/
+Feb 04 16:20:02 *	                    http://spotchat.org/servers/
+Feb 04 16:20:02 *	 
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	                      RULES (FOR THOSE WITHOUT COMMON SENSE)
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	: On connecting to this Network you are agreeing to be scanned for open
+Feb 04 16:20:02 *	     Proxies. Please disregard any messages from Monitoring or Security
+Feb 04 16:20:02 *	     software about this matter, it helps us keep our network a safe place.
+Feb 04 16:20:02 *	: Bots are allowed if they cause no harm to other Users on this Network or 
+Feb 04 16:20:02 *	     annoy them in any way. Bots disturbing the normal flow of this Network
+Feb 04 16:20:02 *	     are not allowed.
+Feb 04 16:20:02 *	: Bots are to be marked with the usermode +B ( /MODE nick +B )
+Feb 04 16:20:02 *	: 3 connections per IP are allowed on this IRC Network. Exceptions can be 
+Feb 04 16:20:02 *	     arranged in consultation with the Operators. 
+Feb 04 16:20:02 *	: NOT allowed: hacking of any kind, warez, XDCC, dissemination of pornographic content,
+Feb 04 16:20:02 *	     overexposure of violence, trolling and flooding/spamming.
+Feb 04 16:20:02 *	: Listen to the IRC Operators and respect their decisions. Decisions made
+Feb 04 16:20:02 *	     by the IRC Operators are final.
+Feb 04 16:20:02 *	 
+Feb 04 16:20:02 *	The Operators of this Network reserve the right to block Channels or Users 
+Feb 04 16:20:02 *	who breach these rules and to change the above rules without prior notice.
+Feb 04 16:20:02 *	 
+Feb 04 16:20:02 *	Anyone who operates computer sabotage against us make themselves liable 
+Feb 04 16:20:02 *	to prosecution under Section 303b of the German Criminal Code and we will 
+Feb 04 16:20:02 *	press charges against them.
+Feb 04 16:20:02 *	 
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	                      SOME IMPORTANT COMMANDS (NO SHORTCUTS)
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	vHosts:
+Feb 04 16:20:02 *	      /MSG HostServ HELP REQUEST
+Feb 04 16:20:02 *	Nicks:
+Feb 04 16:20:02 *	      /MSG NickServ HELP REGISTER
+Feb 04 16:20:02 *	      /MSG NickServ HELP SET
+Feb 04 16:20:02 *	Channels:
+Feb 04 16:20:02 *	      /MSG ChanServ HELP REGISTER
+Feb 04 16:20:02 *	      /MSG ChanServ HELP FLAGS
+Feb 04 16:20:02 *	 
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	           SPOTCHAT ADMINISTRATION: See http://spotchat.org/staff/
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	In case a User is masquerading as an IRC-Op and no Operator can be found
+Feb 04 16:20:02 *	   please immediately contact Network management!
+Feb 04 16:20:02 *	 
+Feb 04 16:20:02 *	Contact Us via (in order of fastest service to slowest): 
+Feb 04 16:20:02 *	1) The #SpotChat Channel
+Feb 04 16:20:02 *	2) Email us at opers@spotchat.org
+Feb 04 16:20:02 *	3) http://spotchat.org/contact/
+Feb 04 16:20:02 *	=============================================================================
+Feb 04 16:20:02 *	End of message of the day.
+Feb 04 16:20:02 *	SpotChat-q5ef12.dyn.optonline.net :is now your displayed host
+Feb 04 16:20:02 *	plucky sets mode +i on plucky
+Feb 04 16:20:02 *	plucky sets mode +x on plucky
+Feb 04 16:20:02 *	plucky sets mode +R on plucky
+Feb 04 16:20:02 -InfoServ-	*** Message(s) of the Day ***
+Feb 04 16:20:02 -InfoServ-	[New connect modes] Notice from r00t, posted 16:57 on 09/05/2018:
+Feb 04 16:20:02 -InfoServ-	We now set usermode +R by default when you connect to SpotChat. This means PMs from unregistered users are blocked. This is a good time to register with SpotChat services if you haven't already. See /msg NickServ help REGISTER   for help with that, or go to the #SpotChat channel.
+Feb 04 16:20:02 -InfoServ-	*** End of Message(s) of the Day ***
+Feb 04 16:20:02 -NickServ-	Welcome to SpotChat, plucky! Here on SpotChat, we provide services to enable the registration of nicknames and channels! For details, type /msg NickServ HELP and /msg ChanServ HELP
+**** ENDING LOGGING AT Tue Feb  4 16:21:19 2025
+

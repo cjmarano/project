@@ -1,0 +1,13 @@
+2024/01/09-10:40:02.219 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.mvphealthcare.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/09-10:40:02.219 6612c Recovering log #10
+2024/01/09-10:40:02.219 6612c Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_www.mvphealthcare.com_0.indexeddb.leveldb/000010.log 
+2024/01/09-10:40:03.096 6612f Level-0 table #14: started
+2024/01/09-10:40:03.099 6612f Level-0 table #14: 589 bytes OK
+2024/01/09-10:40:03.102 6612f Delete type=0 #10
+2024/01/09-10:40:03.102 6612c Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at '\x00\x03\x00\x00\x05' @ 47 : 1
+2024/01/09-10:40:03.102 6612c Compacting 1@0 + 1@1 files
+2024/01/09-10:40:03.105 6612c Generated table #15@0: 4 keys, 259 bytes
+2024/01/09-10:40:03.105 6612c Compacted 1@0 + 1@1 files => 259 bytes
+2024/01/09-10:40:03.109 6612c compacted to: files[ 0 1 1 0 0 0 0 ]
+2024/01/09-10:40:03.109 6612c Delete type=2 #14
+2024/01/09-10:40:03.110 6612c Manual compaction at level-0 from '\x00\x03\x00\x00\x05' @ 47 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

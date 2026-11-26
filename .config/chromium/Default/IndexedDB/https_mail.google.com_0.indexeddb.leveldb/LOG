@@ -1,0 +1,6 @@
+2024/01/19-06:40:44.944 aef Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/19-06:40:44.944 aef Recovering log #15
+2024/01/19-06:40:44.949 aef Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000015.log 
+2024/01/19-06:41:03.393 af0 Level-0 table #21: started
+2024/01/19-06:41:03.429 af0 Level-0 table #21: 2651568 bytes OK
+2024/01/19-06:41:03.434 af0 Delete type=0 #15

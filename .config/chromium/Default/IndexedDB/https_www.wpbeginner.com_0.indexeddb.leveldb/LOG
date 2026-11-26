@@ -1,0 +1,6 @@
+2024/01/11-18:08:38.798 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_www.wpbeginner.com_0.indexeddb.leveldb since it was missing.
+2024/01/11-18:08:38.805 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.wpbeginner.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/11-18:08:52.753 6612d Level-0 table #5: started
+2024/01/11-18:08:52.758 6612d Level-0 table #5: 1756 bytes OK
+2024/01/11-18:08:52.762 6612d Delete type=0 #3
+2024/01/11-18:08:52.763 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

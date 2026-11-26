@@ -1,0 +1,10 @@
+# settings
+
+(GimpGegl-gegl-c2g-config "2023-08-19 21:17:13"
+    (time 1692494233)
+    (radius 300)
+    (samples 4)
+    (iterations 10)
+    (enhance-shadows no))
+
+# end of settings

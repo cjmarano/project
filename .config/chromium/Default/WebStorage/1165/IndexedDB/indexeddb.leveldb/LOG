@@ -1,0 +1,6 @@
+2024/01/15-15:13:12.348 a4c Creating DB /home/plucky/.config/chromium/Default/WebStorage/1165/IndexedDB/indexeddb.leveldb since it was missing.
+2024/01/15-15:13:12.356 a4c Reusing MANIFEST /home/plucky/.config/chromium/Default/WebStorage/1165/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2024/01/15-15:13:20.741 a4d Level-0 table #5: started
+2024/01/15-15:13:20.746 a4d Level-0 table #5: 8423 bytes OK
+2024/01/15-15:13:20.750 a4d Delete type=0 #3
+2024/01/15-15:13:20.751 a4d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

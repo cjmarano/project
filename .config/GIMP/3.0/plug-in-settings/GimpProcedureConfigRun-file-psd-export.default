@@ -1,0 +1,13 @@
+# settings
+
+(clippingpath no)
+(clippingpathflatness 0.20000000000000001)
+(cmyk no)
+(duotone no)
+(include-exif yes)
+(include-iptc yes)
+(include-xmp yes)
+(include-color-profile yes)
+(include-thumbnail yes)
+
+# end of settings

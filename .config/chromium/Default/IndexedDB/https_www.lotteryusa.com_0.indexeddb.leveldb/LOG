@@ -1,0 +1,6 @@
+2024/01/06-18:43:05.647 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_www.lotteryusa.com_0.indexeddb.leveldb since it was missing.
+2024/01/06-18:43:05.655 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.lotteryusa.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/06-18:43:22.532 6612d Level-0 table #5: started
+2024/01/06-18:43:22.536 6612d Level-0 table #5: 387 bytes OK
+2024/01/06-18:43:22.540 6612d Delete type=0 #3
+2024/01/06-18:43:22.540 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

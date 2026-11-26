@@ -1,0 +1,11 @@
+# settings
+
+(GimpGegl-gegl-noise-cie-lch-config "2026-10-30 19:33:48"
+    (time 1793403228)
+    (holdness 5)
+    (lightness-distance 40)
+    (chroma-distance 25)
+    (hue-distance 3)
+    (seed 0))
+
+# end of settings

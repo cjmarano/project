@@ -1,0 +1,16 @@
+# settings
+
+(GimpGegl-gegl-exposure-config "2026-08-16 22:00:49"
+    (time 1786932049)
+    (black-level 0.08299999999999999)
+    (exposure -0.14999999999999999))
+(GimpGegl-gegl-exposure-config "2024-12-10 18:16:33"
+    (time 1733872593)
+    (black-level 0)
+    (exposure 0))
+(GimpGegl-gegl-exposure-config "2024-12-10 18:16:16"
+    (time 1733872576)
+    (black-level 0)
+    (exposure 1.2000000000000008))
+
+# end of settings

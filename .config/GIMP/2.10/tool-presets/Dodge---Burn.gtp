@@ -1,0 +1,25 @@
+# GIMP tool preset file
+
+(icon-name "gimp-tool-dodge")
+(name "Dodge / Burn")
+(tool-options "GimpDodgeBurnOptions"
+    (tool "gimp-dodge-burn-tool")
+    (opacity 0.59099999999999997)
+    (brush "2. Hardness 025")
+    (dynamics "Dynamics Off")
+    (palette "Default")
+    (brush-size 51)
+    (brush-spacing 0.050000000000000003)
+    (brush-hardness 0.25)
+    (brush-force 0.54300000000000004))
+(use-fg-bg no)
+(use-opacity-paint-mode yes)
+(use-brush yes)
+(use-dynamics yes)
+(use-mypaint-brush no)
+(use-gradient no)
+(use-pattern no)
+(use-palette no)
+(use-font no)
+
+# end of GIMP tool preset file

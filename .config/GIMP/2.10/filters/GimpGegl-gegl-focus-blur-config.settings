@@ -1,0 +1,36 @@
+# settings
+
+(GimpGegl-gegl-focus-blur-config "2024-10-08 15:57:15"
+    (time 1728417435)
+    (blur-type gaussian)
+    (blur-radius 25)
+    (highlight-factor 0)
+    (highlight-threshold-low 0)
+    (highlight-threshold-high 1)
+    (shape circle)
+    (x 0.5)
+    (y 0.5)
+    (radius 0.75)
+    (focus 0.25)
+    (midpoint 0.5)
+    (aspect-ratio 0)
+    (rotation 0)
+    (high-quality no))
+(GimpGegl-gegl-focus-blur-config "2024-10-08 15:56:50"
+    (time 1728417410)
+    (blur-type gaussian)
+    (blur-radius 25)
+    (highlight-factor 0)
+    (highlight-threshold-low 0)
+    (highlight-threshold-high 1)
+    (shape circle)
+    (x 0.5)
+    (y 0.5)
+    (radius 0.75)
+    (focus 0.25)
+    (midpoint 0.5)
+    (aspect-ratio 0)
+    (rotation -0.067779861597841773)
+    (high-quality no))
+
+# end of settings

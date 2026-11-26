@@ -1,0 +1,8 @@
+2026/11/07-22:38:29.812 5 Creating DB /home/plucky/.config/net.imput.helium/Default/Local Storage/leveldb since it was missing.
+2026/11/07-22:38:29.841 5 Reusing MANIFEST /home/plucky/.config/net.imput.helium/Default/Local Storage/leveldb/MANIFEST-000001
+2026/11/07-22:50:02.273 9 Level-0 table #5: started
+2026/11/07-22:50:02.281 9 Level-0 table #5: 18576 bytes OK
+2026/11/07-22:50:02.288 9 Delete type=0 #3
+2026/11/07-22:50:15.033 9 Level-0 table #7: started
+2026/11/07-22:50:15.044 9 Level-0 table #7: 23782 bytes OK
+2026/11/07-22:50:15.049 9 Delete type=0 #4

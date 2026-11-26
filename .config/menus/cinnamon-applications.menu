@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<!DOCTYPE Menu
+  PUBLIC '-//freedesktop//DTD Menu 1.0//EN'
+  'http://standards.freedesktop.org/menu-spec/menu-1.0.dtd'>
+<Menu>
+	<Name>Applications</Name>
+	<MergeFile type="parent">/etc/xdg/menus/cinnamon-applications.menu</MergeFile>
+	<DefaultLayout inline="false"/>
+	<Menu>
+		<Name>alacarte-made-d1698b19-3d12-11f1-8170-c85b76f04499</Name>
+		<Directory>alacarte-made-d1698b19-3d12-11f1-8170-c85b76f04499.directory</Directory>
+	</Menu>
+	<Layout>
+		<Merge type="menus"/>
+		<Menuname>Science</Menuname>
+		<Menuname>webapps-webapps</Menuname>
+		<Menuname>Accessories</Menuname>
+		<Menuname>Education</Menuname>
+		<Menuname>Games</Menuname>
+		<Menuname>Graphics</Menuname>
+		<Menuname>Internet</Menuname>
+		<Menuname>Office</Menuname>
+		<Menuname>Other</Menuname>
+		<Menuname>Development</Menuname>
+		<Menuname>Multimedia</Menuname>
+		<Menuname>System</Menuname>
+		<Menuname>Universal Access</Menuname>
+		<Menuname>wine-wine</Menuname>
+		<Menuname>Preferences</Menuname>
+		<Menuname>Administration</Menuname>
+		<Merge type="files"/>
+	</Layout>
+	<Menu>
+		<Name>Other</Name>
+		<Exclude>
+			<Filename>alacarte-made-0d8295d4-f5b7-11ed-85c9-eba7778c0bb7.desktop</Filename>
+		</Exclude>
+		<AppDir>/home/plucky/.local/share/applications</AppDir>
+		<Exclude>
+			<Filename>alacarte-made-71646c12-f5c1-11ed-85c9-eba7778c0bb7.desktop</Filename>
+		</Exclude>
+	</Menu>
+</Menu>

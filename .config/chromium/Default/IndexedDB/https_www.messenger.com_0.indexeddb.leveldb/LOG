@@ -1,0 +1,6 @@
+2024/01/14-17:21:18.412 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_www.messenger.com_0.indexeddb.leveldb since it was missing.
+2024/01/14-17:21:18.420 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.messenger.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/14-17:29:25.624 6612d Level-0 table #5: started
+2024/01/14-17:29:25.634 6612d Level-0 table #5: 179275 bytes OK
+2024/01/14-17:29:25.638 6612d Delete type=0 #3
+2024/01/14-17:29:25.639 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

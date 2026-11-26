@@ -1,0 +1,28 @@
+{
+  "add books dialog dir": "/home/plucky/__Kindle",
+  "add books dialog dir-last-used-filter-spec-all-files": false,
+  "choose library location": "/home/plucky/E_books",
+  "database location dialog": "/home/plucky",
+  "recursive book import root dir dialog": "/home/plucky/Documents/E_books",
+  "sort_history": [
+    [
+      "title",
+      true
+    ],
+    [
+      "authors",
+      true
+    ],
+    [
+      "title",
+      false
+    ],
+    [
+      "timestamp",
+      false
+    ]
+  ],
+  "systray_msg": true,
+  "welcome_wizard_device": "kindle",
+  "welcome_wizard_was_run": true
+}

@@ -1,0 +1,6 @@
+2024/01/08-16:19:09.535 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_search.yahoo.com_0.indexeddb.leveldb since it was missing.
+2024/01/08-16:19:09.546 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_search.yahoo.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/08-16:19:10.062 6612c Level-0 table #5: started
+2024/01/08-16:19:10.065 6612c Level-0 table #5: 1055 bytes OK
+2024/01/08-16:19:10.069 6612c Delete type=0 #3
+2024/01/08-16:19:10.069 6612c Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,33 @@
+version = 3
+
+[[blocks]]
+  type = 'prompt'
+  alignment = 'left'
+  newline = true
+
+  [[blocks.segments]]
+    style = 'plain'
+    template = '{{ .Path }} '
+    foreground = '#77E4F7'
+    type = 'path'
+
+    [blocks.segments.properties]
+      style = 'full'
+
+  [[blocks.segments]]
+    style = 'plain'
+    template = '{{ .HEAD }} '
+    foreground = '#FFE700'
+    type = 'git'
+
+  [[blocks.segments]]
+    style = 'plain'
+    template = "\n"
+    foreground = '#43D426'
+    type = 'text'
+
+  [[blocks.segments]]
+    style = 'plain'
+    template = '> '
+    foreground = '#43D426'
+    type = 'text'

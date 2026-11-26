@@ -1,0 +1,6 @@
+2024/01/14-00:17:50.914 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_www.railpictures.net_0.indexeddb.leveldb since it was missing.
+2024/01/14-00:17:50.922 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.railpictures.net_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/14-00:18:17.693 6612d Level-0 table #5: started
+2024/01/14-00:18:17.695 6612d Level-0 table #5: 391 bytes OK
+2024/01/14-00:18:17.698 6612d Delete type=0 #3
+2024/01/14-00:18:17.699 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

@@ -1,0 +1,7 @@
+2024/01/09-15:44:03.869 66139 Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_identity.metlife.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/09-15:44:03.869 66139 Recovering log #3
+2024/01/09-15:44:03.870 66139 Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_identity.metlife.com_0.indexeddb.leveldb/000003.log 
+2024/01/09-15:44:09.763 6612d Level-0 table #5: started
+2024/01/09-15:44:09.766 6612d Level-0 table #5: 1270 bytes OK
+2024/01/09-15:44:09.770 6612d Delete type=0 #3
+2024/01/09-15:44:09.770 6612d Manual compaction at level-0 from (begin) .. (end); will stop at (end)

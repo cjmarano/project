@@ -1,0 +1,15 @@
+2024/01/18-23:32:34.131 afb Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.dailydot.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/18-23:32:34.132 afb Recovering log #7
+2024/01/18-23:32:34.132 afb Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_www.dailydot.com_0.indexeddb.leveldb/000007.log 
+2024/01/19-00:01:28.639 af0 Level-0 table #12: started
+2024/01/19-00:01:28.642 af0 Level-0 table #12: 940 bytes OK
+2024/01/19-00:01:28.645 af0 Delete type=0 #7
+2024/01/19-00:01:28.645 afb Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2024/01/19-00:01:28.645 af0 Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x01\x02\x03\x00\x00\x80\xd8~j\xd9A' @ 189 : 1
+2024/01/19-00:01:28.645 af0 Compacting 1@1 + 1@2 files
+2024/01/19-00:01:28.648 af0 Generated table #13@1: 46 keys, 997 bytes
+2024/01/19-00:01:28.648 af0 Compacted 1@1 + 1@2 files => 997 bytes
+2024/01/19-00:01:28.652 af0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/01/19-00:01:28.652 af0 Delete type=2 #12
+2024/01/19-00:01:28.652 af0 Delete type=2 #9
+2024/01/19-00:01:28.652 af0 Manual compaction at level-1 from '\x00\x01\x01\x02\x03\x00\x00\x80\xd8~j\xd9A' @ 189 : 1 .. (end); will stop at (end)

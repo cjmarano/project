@@ -1,0 +1,54 @@
+# settings
+
+(GimpGegl-gegl-unsharp-mask-config "2026-11-10 16:57:23"
+    (time 1794347843)
+    (std-dev 3.0199999999999996)
+    (scale 1.4900000000000009)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-31 12:13:12"
+    (time 1793463192)
+    (std-dev 3.8199999999999825)
+    (scale 1.4300000000000008)
+    (threshold 0.17500000000000013))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-30 19:11:59"
+    (time 1793401919)
+    (std-dev 3)
+    (scale 0.5)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-30 19:11:21"
+    (time 1793401881)
+    (std-dev 3.139999999999997)
+    (scale 0.81000000000000028)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-30 17:35:46"
+    (time 1793396146)
+    (std-dev 3)
+    (scale 1.2900000000000007)
+    (threshold 1))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-29 16:44:32"
+    (time 1793306672)
+    (std-dev 3.0299999999999994)
+    (scale 1.1300000000000006)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-29 15:59:59"
+    (time 1793303999)
+    (std-dev 3.0899999999999981)
+    (scale 1.610000000000001)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-10-28 23:03:00"
+    (time 1793242980)
+    (std-dev 3)
+    (scale 1.650000000000001)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-09-29 13:29:48"
+    (time 1790702988)
+    (std-dev 3.0299999999999994)
+    (scale 0.54000000000000004)
+    (threshold 0))
+(GimpGegl-gegl-unsharp-mask-config "2026-07-19 14:31:57"
+    (time 1784485917)
+    (std-dev 3)
+    (scale 0.56000000000000005)
+    (threshold 0))
+
+# end of settings

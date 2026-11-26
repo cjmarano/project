@@ -1,0 +1,6 @@
+2024/01/09-10:51:08.643 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_leplb0640.upoint.ap.alight.com_0.indexeddb.leveldb since it was missing.
+2024/01/09-10:51:08.650 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_leplb0640.upoint.ap.alight.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/09-10:59:10.999 66139 Level-0 table #5: started
+2024/01/09-10:59:11.004 66139 Level-0 table #5: 51645 bytes OK
+2024/01/09-10:59:11.007 66139 Delete type=0 #3
+2024/01/09-10:59:11.007 66139 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

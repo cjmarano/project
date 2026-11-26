@@ -1,0 +1,138 @@
+# GIMP sessionrc
+# 
+# This file takes session-specific info (that is info, you want to keep
+# between two GIMP sessions).  You are not supposed to edit it manually, but
+# of course you can do.  The sessionrc will be entirely rewritten every time
+# you quit GIMP.  If this file isn't found, defaults are used.
+
+(session-info "toplevel"
+    (factory-entry "gimp-empty-image-window")
+    (position 0 0)
+    (size 1280 414)
+    (open-on-exit))
+(session-info "toplevel"
+    (factory-entry "gimp-single-image-window")
+    (position 142 0)
+    (size 1768 994))
+(session-info "toplevel"
+    (factory-entry "gimp-file-open-dialog")
+    (position 0 0)
+    (size 1536 796))
+(session-info "toplevel"
+    (factory-entry "gimp-shear-tool-dialog")
+    (position 464 463))
+(session-info "toplevel"
+    (factory-entry "gimp-scale-tool-dialog")
+    (position 495 465))
+(session-info "toplevel"
+    (factory-entry "gimp-file-save-dialog")
+    (position 0 0)
+    (size 1280 652))
+(session-info "toplevel"
+    (factory-entry "gimp-file-export-dialog")
+    (position 0 0)
+    (size 1280 652))
+(session-info "toplevel"
+    (factory-entry "gimp-toolbox-color-dialog")
+    (position 351 0))
+(session-info "toplevel"
+    (factory-entry "gimp-preferences-dialog")
+    (position 190 187)
+    (size 1129 555))
+(session-info "toplevel"
+    (factory-entry "gimp-image-new-dialog")
+    (position 443 87))
+(session-info "toplevel"
+    (factory-entry "gimp-rotate-tool-dialog")
+    (position 458 149))
+(session-info "toplevel"
+    (factory-entry "gimp-input-devices-dialog")
+    (position 80 24))
+(session-info "toplevel"
+    (factory-entry "gimp-color-balance-tool-dialog")
+    (position 244 0))
+(session-info "toplevel"
+    (factory-entry "gimp-brightness-contrast-tool-dialog")
+    (position 244 24))
+(session-info "toplevel"
+    (factory-entry "gimp-operation-tool-dialog")
+    (position 844 178))
+(session-info "toplevel"
+    (factory-entry "gimp-levels-tool-dialog")
+    (position 174 40)
+    (size 599 687))
+(session-info "toplevel"
+    (factory-entry "gimp-toolbox-window")
+    (position 0 0)
+    (size 56 652)
+    (open-on-exit)
+    (gimp-toolbox))
+(session-info "toplevel"
+    (factory-entry "gimp-dock-window")
+    (position 707 0)
+    (size 573 652)
+    (open-on-exit)
+    (aux-info
+        (show-image-menu "false")
+        (follow-active-image "true"))
+    (gimp-dock
+        (book
+            (current-page 2)
+            (dockable "gimp-selection-editor"
+                (tab-style automatic)
+                (aux-info
+                    (show-button-bar "true")))
+            (dockable "gimp-brush-grid"
+                (tab-style automatic)
+                (aux-info
+                    (show-button-bar "true")))
+            (dockable "gimp-brush-editor"
+                (tab-style automatic)
+                (aux-info
+                    (edit-active "true")
+                    (current-data "2. Hardness 025"))))
+        (book
+            (position 362)
+            (current-page 0)
+            (dockable "gimp-layer-list"
+                (tab-style automatic)
+                (preview-size 32)
+                (aux-info
+                    (show-button-bar "true"))))
+        (book
+            (position 545)
+            (current-page 0)
+            (dockable "gimp-image-list"
+                (tab-style automatic)
+                (aux-info
+                    (show-button-bar "true"))))))
+(session-info "toplevel"
+    (factory-entry "gimp-threshold-tool-dialog")
+    (position 210 384))
+(session-info "toplevel"
+    (factory-entry "gimp-curves-tool-dialog")
+    (position 235 0)
+    (size 381 560))
+(session-info "toplevel"
+    (factory-entry "gimp-dock-window")
+    (position 1080 412)
+    (size 200 240)
+    (open-on-exit)
+    (aux-info
+        (show-image-menu "false")
+        (follow-active-image "true"))
+    (gimp-dock
+        (book
+            (current-page 0)
+            (dockable "gimp-tool-options"
+                (tab-style automatic)
+                (aux-info
+                    (show-button-bar "true"))))))
+
+(hide-docks no)
+(single-window-mode no)
+(show-tabs yes)
+(tabs-position 0)
+(last-tip-shown 0)
+
+# end of sessionrc

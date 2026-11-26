@@ -1,0 +1,5 @@
+2024/01/11-18:12:57.388 6612c Creating DB /home/plucky/.config/chromium/Default/IndexedDB/https_www.newyorker.com_0.indexeddb.leveldb since it was missing.
+2024/01/11-18:12:57.398 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.newyorker.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/11-18:13:39.085 6612d Level-0 table #5: started
+2024/01/11-18:13:39.103 6612d Level-0 table #5: 4187597 bytes OK
+2024/01/11-18:13:39.108 6612d Delete type=0 #3

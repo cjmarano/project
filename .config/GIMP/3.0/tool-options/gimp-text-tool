@@ -1,0 +1,8 @@
+# GIMP gimp-text-tool options
+
+(foreground
+    (color "R'G'B'A u8" 4 "\321\211\237\377" 0))
+(palette "Default")
+(font "")
+
+# end of gimp-text-tool options

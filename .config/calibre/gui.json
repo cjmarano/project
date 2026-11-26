@@ -1,0 +1,467 @@
+{
+  "book_details_splitter_horizontal_state": [
+    false,
+    0
+  ],
+  "book_details_splitter_vertical_state": [
+    true,
+    120
+  ],
+  "book_info_dialog_splitter_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAEAAAACAAABXgAAAXcB/////wEAAAABAA=="
+  },
+  "book_list_pin_splitter_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAEAAAACAAABAAAAAEYA/////wEAAAABAA=="
+  },
+  "booklist_grid": true,
+  "convert_single_dialog_geom": {
+    "__class__": "bytearray",
+    "__value__": "AdnQywADAAAAAAAAAAAACgAABzkAAAP9AAAAAAAAACoAAAc5AAAD/QAAAAEAAAAAB4AAAAAAAAAAKgAABzkAAAP9"
+  },
+  "cover_browser_splitter_horizontal_state": [
+    false,
+    550
+  ],
+  "cover_browser_splitter_vertical_state": [
+    false,
+    300
+  ],
+  "cover_grid_color": [
+    80,
+    80,
+    80
+  ],
+  "cover_grid_texture": null,
+  "custom_colors_for_color_dialog": [
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ]
+  ],
+  "default_author_link": null,
+  "dnd_merge": false,
+  "duplicates-question-dialog-geometry": {
+    "__class__": "bytearray",
+    "__value__": "AdnQywADAAAAAA/8AAAAfgAAFbkAAAIVAAAP/AAAAJwAABW5AAACFQAAAAAAAAAAB4AAAA/8AAAAnAAAFbkAAAIV"
+  },
+  "font": [
+    "Hack Nerd Font",
+    14,
+    50,
+    false
+  ],
+  "font_stretch": 0,
+  "geometry-of-book_info_dialog_geometry": {
+    "frame_geometry": {
+      "height": 824,
+      "width": 910,
+      "x": 2233,
+      "y": 0
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 796,
+      "width": 910,
+      "x": 2233,
+      "y": 28
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 796,
+      "width": 910,
+      "x": 2233,
+      "y": 28
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAi5AAAAAAAADEYAAAM3AAAIuQAAABwAAAxGAAADNwAAAAAAAAAABgAAAAi5AAAAHAAADEYAAAM3"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 864,
+        "width": 1536,
+        "x": 1920,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Sharp Corporation",
+      "model": "",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 864,
+        "width": 1536
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3456,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-calibre_main_window_geometry": {
+    "frame_geometry": {
+      "height": 666,
+      "width": 1498,
+      "x": 1920,
+      "y": 81
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 638,
+      "width": 1498,
+      "x": 1920,
+      "y": 109
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 638,
+      "width": 1498,
+      "x": 1920,
+      "y": 109
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAeAAAAAUQAADVkAAALqAAAHgAAAAG0AAA1ZAAAC6gAAAAAAAAAABgAAAAeAAAAAbQAADVkAAALq"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 864,
+        "width": 1536,
+        "x": 1920,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Sharp Corporation",
+      "model": "",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 864,
+        "width": 1536
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3456,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-convert_single_dialog_geom": {
+    "frame_geometry": {
+      "height": 824,
+      "width": 1536,
+      "x": 1920,
+      "y": 0
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 796,
+      "width": 1536,
+      "x": 1920,
+      "y": 28
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 796,
+      "width": 1536,
+      "x": 1920,
+      "y": 28
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAeAAAAAAAAADX8AAAM3AAAHgAAAABwAAA1/AAADNwAAAAAAAAAABgAAAAeAAAAAHAAADX8AAAM3"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 864,
+        "width": 1536,
+        "x": 1920,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Sharp Corporation",
+      "model": "",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 864,
+        "width": 1536
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3456,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-duplicates-question-dialog-geometry": {
+    "frame_geometry": {
+      "height": 410,
+      "width": 1470,
+      "x": 225,
+      "y": 304
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 378,
+      "width": 1470,
+      "x": 225,
+      "y": 336
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 378,
+      "width": 1470,
+      "x": 225,
+      "y": 336
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAADhAAABMAAABp4AAALJAAAA4QAAAVAAAAaeAAACyQAAAAEAAAAAB4AAAADhAAABUAAABp4AAALJ"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 1080,
+        "width": 1920,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 1,
+      "manufacturer": "HP Inc.",
+      "model": "HP 24mh-",
+      "name": "DP-1-1",
+      "serial": "3CM10131Z6",
+      "size_in_logical_pixels": {
+        "height": 1080,
+        "width": 1920
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3840,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-preferences dialog geometry": {
+    "frame_geometry": {
+      "height": 748,
+      "width": 1412,
+      "x": 2014,
+      "y": 40
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 720,
+      "width": 1412,
+      "x": 2014,
+      "y": 68
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 720,
+      "width": 1412,
+      "x": 2014,
+      "y": 68
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAfeAAAAKAAADWEAAAMTAAAH3gAAAEQAAA1hAAADEwAAAAAAAAAABkAAAAfeAAAARAAADWEAAAMT"
+    },
+    "screen": {
+      "depth": 24,
+      "device_pixel_ratio": 1.0,
+      "geometry_in_logical_pixels": {
+        "height": 900,
+        "width": 1600,
+        "x": 1920,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Sharp Corporation",
+      "model": "",
+      "name": "eDP-1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 900,
+        "width": 1600
+      },
+      "virtual_geometry": {
+        "height": 1080,
+        "width": 3520,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "grid view visible": false,
+  "library_usage_stats": {
+    "/home/plucky/Calibre Library": 72
+  },
+  "main_window_central_widget_state": {
+    "layout": "narrow",
+    "narrow_desires": {
+      "book_details_height": 0.44142259414225943,
+      "cover_browser_width": 0.30846887268648343,
+      "quick_view_height": 0.2839506172839506,
+      "tag_browser_width": 0.14862591138530568
+    },
+    "narrow_visibility": {
+      "book_details": true,
+      "book_list": true,
+      "cover_browser": false,
+      "quick_view": false,
+      "tag_browser": true
+    },
+    "wide_desires": {
+      "book_details_width": 0.3,
+      "cover_browser_height": 0.30303030303030304,
+      "quick_view_height": 0.23232323232323232,
+      "tag_browser_width": 0.11217049915872125
+    },
+    "wide_visibility": {
+      "book_details": false,
+      "book_list": true,
+      "cover_browser": false,
+      "quick_view": false,
+      "tag_browser": true
+    }
+  },
+  "preferences dialog geometry": {
+    "__class__": "bytearray",
+    "__value__": "AdnQywADAAAAAAgzAAAAPAAADbYAAAMpAAAIMwAAAFoAAA22AAADKQAAAAAAAAAAB4AAAAgzAAAAWgAADbYAAAMp"
+  },
+  "previous_sort_order_BooksView": {
+    "authors": true,
+    "size": true,
+    "title": true
+  },
+  "quick_start_guide_added": true,
+  "quickview visible": false,
+  "replace_scene_breaks_history": [
+    "",
+    "<hr />",
+    "∗ ∗ ∗",
+    "• • •",
+    "♦ ♦ ♦",
+    "† †",
+    "‡ ‡ ‡",
+    "∞ ∞ ∞",
+    "¤ ¤ ¤"
+  ],
+  "row_numbers_in_book_list": false,
+  "search bar visible": true,
+  "show_emblems": false,
+  "show_splash_screen": false,
+  "tag browser search box visible": false,
+  "tag_browser_splitter_horizontal_state": [
+    true,
+    200
+  ]
+}

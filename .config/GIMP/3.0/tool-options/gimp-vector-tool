@@ -1,0 +1,13 @@
+# GIMP gimp-vector-tool options
+
+(foreground
+    (color "R'G'B'A u8" 4 "\321\211\237\377" 0))
+(background
+    (color "HSVA float" 16 "\216\343x\77\325\73\351\76\227\320h\77\0\0\200\77" 0))
+(brush "2. Hardness 025")
+(dynamics "Pressure Size")
+(pattern "Pine")
+(gradient "Custom")
+(palette "Default")
+
+# end of gimp-vector-tool options

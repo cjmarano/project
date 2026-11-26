@@ -1,0 +1,13 @@
+# settings
+
+(GimpGegl-gegl-shadows-highlights-config "2024-11-28 19:05:12"
+    (time 1732838712)
+    (shadows 53)
+    (highlights 0)
+    (whitepoint -0.42000000000000021)
+    (radius 100)
+    (compress 50)
+    (shadows-ccorrect 100)
+    (highlights-ccorrect 24))
+
+# end of settings

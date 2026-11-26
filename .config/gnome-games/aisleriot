@@ -1,0 +1,11 @@
+[Aisleriot Config]
+ShowToolbar=true
+ShowStatusbar=true
+Sound=true
+Animations=true
+Recent=klondike;
+Variation=klondike.scm
+
+[klondike.scm]
+Statistic=2243;5186;148;2225;
+Options=8

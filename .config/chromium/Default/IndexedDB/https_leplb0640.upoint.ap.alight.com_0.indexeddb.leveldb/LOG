@@ -1,0 +1,26 @@
+2024/01/13-21:11:41.761 6612c Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_leplb0640.upoint.ap.alight.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/13-21:11:41.761 6612c Recovering log #4
+2024/01/13-21:11:41.761 6612c Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_leplb0640.upoint.ap.alight.com_0.indexeddb.leveldb/000004.log 
+2024/01/13-21:11:47.479 6612f Level-0 table #8: started
+2024/01/13-21:11:47.483 6612f Level-0 table #8: 23085 bytes OK
+2024/01/13-21:11:47.487 6612f Delete type=0 #4
+2024/01/13-21:11:47.487 6612c Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2024/01/13-21:11:49.491 6612d Level-0 table #10: started
+2024/01/13-21:11:49.495 6612d Level-0 table #10: 256 bytes OK
+2024/01/13-21:11:49.499 6612d Delete type=0 #7
+2024/01/13-21:11:49.500 6612d Manual compaction at level-0 from (begin) .. (end); will stop at '\x00\x00\x00\x002\x02W\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 2735 : 0
+2024/01/13-21:11:49.500 6612d Compacting 1@0 + 1@1 files
+2024/01/13-21:11:49.504 6612d Generated table #11@0: 62 keys, 1489 bytes
+2024/01/13-21:11:49.505 6612d Compacted 1@0 + 1@1 files => 1489 bytes
+2024/01/13-21:11:49.508 6612d compacted to: files[ 0 1 1 0 0 0 0 ]
+2024/01/13-21:11:49.509 6612d Delete type=2 #8
+2024/01/13-21:11:49.509 6612d Delete type=2 #10
+2024/01/13-21:11:49.510 6612d Manual compaction at level-0 from '\x00\x00\x00\x002\x02W\x01\x00\x00\x00\x00\x00\x00\x00\x00' @ 2735 : 0 .. (end); will stop at (end)
+2024/01/13-21:11:49.510 6612d Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x01\x16\x02\x01\x1d\x00c\x00o\x00r\x00e\x00U\x00t\x00i\x00l\x00i\x00t\x00i\x00e\x00s\x00A\x00c\x00c\x00e\x00s\x00s\x00i\x00b\x00i\x00l\x00i\x00t\x00y\x00K\x00e\x00y' @ 2622 : 0
+2024/01/13-21:11:49.510 6612d Compacting 1@1 + 1@2 files
+2024/01/13-21:11:49.516 6612d Generated table #12@1: 758 keys, 10722 bytes
+2024/01/13-21:11:49.517 6612d Compacted 1@1 + 1@2 files => 10722 bytes
+2024/01/13-21:11:49.520 6612d compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/01/13-21:11:49.521 6612d Delete type=2 #5
+2024/01/13-21:11:49.521 6612d Delete type=2 #11
+2024/01/13-21:11:49.522 6612d Manual compaction at level-1 from '\x00\x01\x16\x02\x01\x1d\x00c\x00o\x00r\x00e\x00U\x00t\x00i\x00l\x00i\x00t\x00i\x00e\x00s\x00A\x00c\x00c\x00e\x00s\x00s\x00i\x00b\x00i\x00l\x00i\x00t\x00y\x00K\x00e\x00y' @ 2622 : 0 .. (end); will stop at (end)

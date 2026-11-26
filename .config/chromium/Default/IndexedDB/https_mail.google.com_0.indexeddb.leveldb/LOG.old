@@ -1,0 +1,9 @@
+2024/01/18-23:30:01.950 aef Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/18-23:30:01.950 aef Recovering log #15
+2024/01/18-23:30:01.952 aef Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_mail.google.com_0.indexeddb.leveldb/000015.log 
+2024/01/18-23:30:08.447 aef Compacting 1@1 + 1@2 files
+2024/01/18-23:30:08.459 aef Generated table #18@1: 184 keys, 404888 bytes
+2024/01/18-23:30:08.459 aef Compacted 1@1 + 1@2 files => 404888 bytes
+2024/01/18-23:30:08.462 aef compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/01/18-23:30:08.463 aef Delete type=2 #16
+2024/01/18-23:30:08.463 aef Delete type=2 #14

@@ -1,0 +1,14 @@
+# settings
+
+(GimpGegl-gegl-unsharp-mask-config "2024-07-25 17:28:50"
+    (time 1721942930)
+    (std-dev 12.391999999999999)
+    (scale 3.6640000000000001)
+    (threshold 0.114))
+(GimpGegl-gegl-unsharp-mask-config "2024-05-28 18:09:21"
+    (time 1716934161)
+    (std-dev 3)
+    (scale 0.5)
+    (threshold 0))
+
+# end of settings

@@ -1,0 +1,8 @@
+2024/01/18-16:51:07.095 af0 Reusing MANIFEST /home/plucky/.config/chromium/Default/WebStorage/1179/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2024/01/18-16:51:07.096 af0 Recovering log #7
+2024/01/18-16:51:07.096 af0 Reusing old log /home/plucky/.config/chromium/Default/WebStorage/1179/IndexedDB/indexeddb.leveldb/000007.log 
+2024/01/18-16:51:07.096 af0 Delete type=2 #5
+2024/01/18-16:51:07.146 aef Level-0 table #12: started
+2024/01/18-16:51:07.149 aef Level-0 table #12: 8291 bytes OK
+2024/01/18-16:51:07.156 aef Delete type=0 #7
+2024/01/18-16:51:07.156 afb Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)

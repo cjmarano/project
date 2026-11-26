@@ -1,0 +1,12 @@
+2024/01/19-14:54:07.964 aef Reusing MANIFEST /home/plucky/.config/chromium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2024/01/19-14:54:07.965 aef Recovering log #311
+2024/01/19-14:54:07.968 aef Reusing old log /home/plucky/.config/chromium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000311.log 
+2024/01/19-15:41:38.157 af0 Level-0 table #316: started
+2024/01/19-15:41:38.172 af0 Level-0 table #316: 1338971 bytes OK
+2024/01/19-15:41:38.177 af0 Delete type=0 #311
+2024/01/19-15:41:51.294 afb Compacting 1@1 + 1@2 files
+2024/01/19-15:41:51.306 afb Generated table #317@1: 401 keys, 60730 bytes
+2024/01/19-15:41:51.306 afb Compacted 1@1 + 1@2 files => 60730 bytes
+2024/01/19-15:41:51.309 afb compacted to: files[ 0 0 1 0 0 0 0 ]
+2024/01/19-15:41:51.309 afb Delete type=2 #313
+2024/01/19-15:41:51.309 afb Delete type=2 #316

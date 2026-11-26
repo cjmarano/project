@@ -1,0 +1,12 @@
+# GIMP gimp-bucket-fill-tool options
+
+(foreground
+    (color "R'G'B'A u8" 4 "\321\211\237\377" 0))
+(background
+    (color "HSVA float" 16 "\216\343x\77\325\73\351\76\227\320h\77\0\0\200\77" 0))
+(pattern "Pine")
+(brush-size 51)
+(brush-hardness 0.5)
+(threshold 12)
+
+# end of gimp-bucket-fill-tool options

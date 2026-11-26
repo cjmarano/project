@@ -1,0 +1,16 @@
+# settings
+
+(GimpGegl-gegl-noise-reduction-config "2026-10-30 20:22:24"
+    (time 1793406144)
+    (iterations 4))
+(GimpGegl-gegl-noise-reduction-config "2026-10-30 20:21:20"
+    (time 1793406080)
+    (iterations 11))
+(GimpGegl-gegl-noise-reduction-config "2026-10-30 20:15:54"
+    (time 1793405754)
+    (iterations 12))
+(GimpGegl-gegl-noise-reduction-config "2026-10-30 17:32:47"
+    (time 1793395967)
+    (iterations 7))
+
+# end of settings

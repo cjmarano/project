@@ -1,0 +1,74 @@
+**** BEGIN LOGGING AT Tue Feb  4 16:20:46 2025
+
+Feb 04 16:20:46 *	*** Looking up your ident...
+Feb 04 16:20:46 *	*** Looking up your hostname...
+Feb 04 16:20:46 *	*** Found your hostname (ool-457f8eaf.dyn.optonline.net)
+Feb 04 16:20:46 *	Capabilities supported: account-notify account-tag away-notify batch cap-notify chghost draft/relaymsg=/ echo-message extended-join inspircd.org/poison inspircd.org/standard-replies invite-notify labeled-response message-tags multi-prefix sasl=EXTERNAL,PLAIN server-time setname userhost-in-names 
+Feb 04 16:20:46 *	Capabilities requested: account-notify account-tag away-notify cap-notify chghost extended-join invite-notify multi-prefix server-time setname userhost-in-names 
+Feb 04 16:20:46 *	Capabilities acknowledged: account-notify account-tag away-notify cap-notify chghost extended-join invite-notify multi-prefix server-time setname userhost-in-names
+Feb 04 16:20:50 *	*** Ident lookup timed out, using ~plucky instead.
+**** ENDING LOGGING AT Tue Feb  4 16:20:50 2025
+
+**** BEGIN LOGGING AT Tue Feb  4 16:20:50 2025
+
+Feb 04 16:20:50 *	Welcome to the freenode IRC Network plucky!~plucky@ool-457f8eaf.dyn.optonline.net
+Feb 04 16:20:50 *	Your host is *.freenode.net, running version InspIRCd-3
+Feb 04 16:20:50 *	This server was created 03:31:25 Dec 09 2023
+Feb 04 16:20:50 *	*.freenode.net InspIRCd-3 BDHILRSTWcdghikorswxz ABCDEFIJKLMNOPQRSTUWXYZbcdefhijklmnoprstuvwz :BEFIJLWXYZbdefhjklovw
+Feb 04 16:20:50 *	ACCEPT=30 AWAYLEN=200 BOT=B CALLERID=g CASEMAPPING=ascii CHANLIMIT=#:20 CHANMODES=IXZbew,k,BEFJLWdfjl,ACDKMNOPQRSTUcimnprstuz CHANNELLEN=64 CHANTYPES=# ELIST=CMNTU ESILENCE=CcdiNnPpTtx EXCEPTS=e :are supported by this server
+Feb 04 16:20:50 *	EXTBAN=,ACNOQRSTUacjmnpruwz HOSTLEN=64 INVEX=I KEYLEN=32 KICKLEN=255 LINELEN=512 MAXLIST=I:100,X:100,b:100,e:100,w:100 MAXTARGETS=20 MODES=20 MONITOR=30 NAMELEN=128 NAMESX NETWORK=freenode :are supported by this server
+Feb 04 16:20:50 *	NICKLEN=30 PREFIX=(Yohv)!@%+ REMOVE SAFELIST SECURELIST=60 SILENCE=32 STATUSMSG=!@%+ TOPICLEN=390 UHNAMES USERIP USERLEN=10 USERMODES=,,s,BDHILRSTWcdghikorwxz VBANLIST :are supported by this server
+Feb 04 16:20:50 *	VLIST=b WATCH=32 WHOX :are supported by this server
+Feb 04 16:20:50 *	There are 15 users and 5080 invisible on 10 servers
+Feb 04 16:20:50 *	9 :operator(s) online
+Feb 04 16:20:50 *	14 :unknown connections
+Feb 04 16:20:50 *	9294 :channels formed
+Feb 04 16:20:50 *	I have 2584 clients and 1 servers
+Feb 04 16:20:50 *	Current local users: 2584  Max: 2886
+Feb 04 16:20:50 *	Current global users: 5095  Max: 7850
+Feb 04 16:20:50 *	*.freenode.net message of the day
+Feb 04 16:20:50 *	  Welcome to the
+Feb 04 16:20:50 *	          __                               _
+Feb 04 16:20:50 *	         / _|_ __ ___  ___ _ __   ___   __| | ___
+Feb 04 16:20:50 *	        | |_| '__/ _ \/ _ \ '_ \ / _ \ / _` |/ _ \
+Feb 04 16:20:50 *	        |  _| | |  __/  __/ | | | (_) | (_| |  __/
+Feb 04 16:20:50 *	        |_| |_|  \___|\___|_| |_|\___/ \__,_|\___|
+Feb 04 16:20:50 *	                                   AUTONOMOUS ZONE
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  Connect to us on:
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  Hostname: irc.freenode.net / chat.freenode.net
+Feb 04 16:20:50 *	  Plaintext: 6660-6669
+Feb 04 16:20:50 *	  TLS/SSL: 6697,7000,7070
+Feb 04 16:20:50 *	  Webchat: https://webchat.freenode.net
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  By connecting to freenode you indicate that you have read and accept our
+Feb 04 16:20:50 *	  policies and guidelines as set out on https://freenode.net and agree to
+Feb 04 16:20:50 *	  be scanned for an open proxy.
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  If you are looking for assistance, please try:
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  #help                    - Help with general IRC and Services.
+Feb 04 16:20:50 *	  #chanhelp                - Help with channels and channel services.
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  Checkout some of our communities and services:
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  #trivia                  - All new trivia channel.
+Feb 04 16:20:50 *	  #duckhunt                - Join the hunt.
+Feb 04 16:20:50 *	  #freenode-radio          - Freenode's very own radio channel.
+Feb 04 16:20:50 *	  #freenode                - Chat about freenode.
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  Type /join #<channel>
+Feb 04 16:20:50 *	 
+Feb 04 16:20:50 *	  Thank you for using freenode!
+Feb 04 16:20:50 *	End of message of the day.
+Feb 04 16:20:50 *	freenode-1d5.c1o.0dsl41.IP :is now your displayed host
+Feb 04 16:20:50 *	plucky sets mode +w on plucky
+Feb 04 16:20:50 *	plucky sets mode +R on plucky
+Feb 04 16:20:50 *	plucky sets mode +i on plucky
+Feb 04 16:20:50 *	plucky sets mode +x on plucky
+Feb 04 16:20:50 *	*** You are connected to chat.freenode.net using TLS (SSL) cipher 'TLSv1.3-TLS_AES_256_GCM_SHA384'
+Feb 04 16:20:50 -Global-	[Random News - Aug 14 18:27:23 2024 UTC] Do you like shooting ducks? Join #duckhunt 🦆 | For music needs, join #freenode-radio 🎶 | Are you smarter than a 5th grader? Join #trivia 🧠
+Feb 04 16:20:50 *	Received a CTCP VERSION from Harambe
+**** ENDING LOGGING AT Tue Feb  4 16:21:19 2025
+

@@ -1,0 +1,15 @@
+2024/07/06-13:06:09.535 60146 Reusing MANIFEST /home/plucky/.config/chromium/Default/Extension State/MANIFEST-196875
+2024/07/06-13:06:09.539 60146 Recovering log #209205
+2024/07/06-13:06:09.557 60146 Reusing old log /home/plucky/.config/chromium/Default/Extension State/209205.log 
+2024/07/06-14:49:17.134 60146 Level-0 table #209209: started
+2024/07/06-14:49:17.172 60146 Level-0 table #209209: 840518 bytes OK
+2024/07/06-14:49:17.185 60146 Delete type=0 #209205
+2024/07/06-14:49:17.187 60146 Compacting 4@0 + 1@1 files
+2024/07/06-14:49:17.249 60146 Generated table #209210@0: 4 keys, 1288 bytes
+2024/07/06-14:49:17.249 60146 Compacted 4@0 + 1@1 files => 1288 bytes
+2024/07/06-14:49:17.253 60146 compacted to: files[ 0 1 1 0 0 0 0 ]
+2024/07/06-14:49:17.253 60146 Delete type=2 #209202
+2024/07/06-14:49:17.253 60146 Delete type=2 #209199
+2024/07/06-14:49:17.253 60146 Delete type=2 #209206
+2024/07/06-14:49:17.253 60146 Delete type=2 #209204
+2024/07/06-14:49:17.254 60146 Delete type=2 #209209

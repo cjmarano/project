@@ -1,0 +1,61 @@
+2026/11/07-22:38:30.465 53f8e Creating DB /home/plucky/.config/net.imput.helium/Default/Local Extension Settings/blockjmkbacgjkknlgpkjjiijinjdanf since it was missing.
+2026/11/07-22:38:30.473 53f8e Reusing MANIFEST /home/plucky/.config/net.imput.helium/Default/Local Extension Settings/blockjmkbacgjkknlgpkjjiijinjdanf/MANIFEST-000001
+2026/11/07-22:38:36.036 53f8f Level-0 table #5: started
+2026/11/07-22:38:36.095 53f8f Level-0 table #5: 4857656 bytes OK
+2026/11/07-22:38:36.100 53f8f Delete type=0 #3
+2026/11/07-22:38:49.484 53f8f Level-0 table #7: started
+2026/11/07-22:38:49.598 53f8f Level-0 table #7: 7660769 bytes OK
+2026/11/07-22:38:49.603 53f8f Delete type=0 #4
+2026/11/07-22:39:54.661 53f8e Level-0 table #9: started
+2026/11/07-22:39:55.152 53f8e Level-0 table #9: 37344925 bytes OK
+2026/11/07-22:39:55.164 53f8e Delete type=0 #6
+2026/11/07-22:40:18.449 53f8f Level-0 table #11: started
+2026/11/07-22:40:18.493 53f8f Level-0 table #11: 5189473 bytes OK
+2026/11/07-22:40:18.498 53f8f Delete type=0 #8
+2026/11/07-22:40:23.166 53f92 Level-0 table #13: started
+2026/11/07-22:40:23.296 53f92 Level-0 table #13: 11309534 bytes OK
+2026/11/07-22:40:23.302 53f92 Delete type=0 #10
+2026/11/07-22:40:31.469 53fa6 Level-0 table #15: started
+2026/11/07-22:40:31.540 53fa6 Level-0 table #15: 5266688 bytes OK
+2026/11/07-22:40:31.547 53fa6 Delete type=0 #12
+2026/11/07-22:40:31.552 53fa6 Compacting 4@0 + 1@1 files
+2026/11/07-22:40:31.630 53fa6 Generated table #16@0: 7 keys, 2135851 bytes
+2026/11/07-22:40:31.654 53fa6 Generated table #17@0: 4 keys, 3073068 bytes
+2026/11/07-22:40:31.760 53fa6 Generated table #18@0: 5 keys, 9021145 bytes
+2026/11/07-22:40:31.782 53fa6 Generated table #19@0: 4 keys, 2577805 bytes
+2026/11/07-22:40:31.829 53fa6 Generated table #20@0: 8 keys, 4962937 bytes
+2026/11/07-22:40:31.831 53fa6 Generated table #21@0: 2 keys, 350 bytes
+2026/11/07-22:40:31.831 53fa6 Compacted 4@0 + 1@1 files => 21771156 bytes
+2026/11/07-22:40:31.835 53fa6 compacted to: files[ 0 6 1 0 0 0 0 ]
+2026/11/07-22:40:31.835 53fa6 Delete type=2 #15
+2026/11/07-22:40:31.835 53fa6 Delete type=2 #13
+2026/11/07-22:40:31.835 53fa6 Delete type=2 #7
+2026/11/07-22:40:31.835 53fa6 Delete type=2 #9
+2026/11/07-22:40:31.835 53fa6 Delete type=2 #11
+2026/11/07-22:40:31.857 53fa6 Expanding@1 1+1 (2135851+4857656 bytes) to 6+1 (21771156+4857656 bytes)
+2026/11/07-22:40:31.857 53fa6 Compacting 6@1 + 1@2 files
+2026/11/07-22:40:31.884 53fa6 Generated table #22@1: 7 keys, 2135851 bytes
+2026/11/07-22:40:31.912 53fa6 Generated table #23@1: 4 keys, 3073068 bytes
+2026/11/07-22:40:31.982 53fa6 Generated table #24@1: 8 keys, 3028515 bytes
+2026/11/07-22:40:32.106 53fa6 Generated table #25@1: 4 keys, 7802539 bytes
+2026/11/07-22:40:32.131 53fa6 Generated table #26@1: 4 keys, 2577805 bytes
+2026/11/07-22:40:32.183 53fa6 Generated table #27@1: 7 keys, 5242624 bytes
+2026/11/07-22:40:32.191 53fa6 Generated table #28@1: 8 keys, 745 bytes
+2026/11/07-22:40:32.191 53fa6 Compacted 6@1 + 1@2 files => 23861147 bytes
+2026/11/07-22:40:32.195 53fa6 compacted to: files[ 0 0 7 0 0 0 0 ]
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #16
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #17
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #21
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #20
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #19
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #5
+2026/11/07-22:40:32.195 53fa6 Delete type=2 #18
+2026/11/07-22:40:34.833 53fa6 Level-0 table #30: started
+2026/11/07-22:40:34.920 53fa6 Level-0 table #30: 4827447 bytes OK
+2026/11/07-22:40:34.932 53fa6 Delete type=0 #14
+2026/11/07-22:41:55.385 53f8f Level-0 table #32: started
+2026/11/07-22:41:55.452 53f8f Level-0 table #32: 9691625 bytes OK
+2026/11/07-22:41:55.458 53f8f Delete type=0 #29
+2026/11/07-22:41:58.493 53f8f Level-0 table #34: started
+2026/11/07-22:41:58.866 53f8f Level-0 table #34: 36924630 bytes OK
+2026/11/07-22:41:58.875 53f8f Delete type=0 #31

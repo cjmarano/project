@@ -1,0 +1,18 @@
+**** BEGIN LOGGING AT Tue Feb  4 16:19:57 2025
+
+Feb 04 16:19:57 *	*** Looking up your ident...
+Feb 04 16:19:57 *	*** Looking up your hostname...
+Feb 04 16:19:57 *	Capabilities supported: account-notify account-tag away-notify batch cap-notify chghost echo-message extended-join extended-monitor inspircd.org/poison invite-notify labeled-response message-tags multi-prefix server-time standard-replies tls userhost-in-names 
+Feb 04 16:19:57 *	Capabilities requested: account-notify account-tag away-notify cap-notify chghost extended-join extended-monitor invite-notify multi-prefix server-time userhost-in-names 
+Feb 04 16:19:57 *	Capabilities acknowledged: account-notify account-tag away-notify cap-notify chghost extended-join extended-monitor invite-notify multi-prefix server-time userhost-in-names
+Feb 04 16:19:57 *	*** Found your hostname (ool-457f8eaf.dyn.optonline.net)
+Feb 04 16:20:02 *	*** Ident lookup timed out, using ~plucky instead.
+**** ENDING LOGGING AT Tue Feb  4 16:20:02 2025
+
+**** BEGIN LOGGING AT Tue Feb  4 16:20:02 2025
+
+Feb 04 16:20:02 *	Welcome to the SpotChat IRC Network plucky!~plucky@ool-457f8eaf.dyn.optonline.net
+Feb 04 16:20:02 *	Your host is lamia.uk.SpotChat.org, running version InspIRCd-3
+Feb 04 16:20:02 *	This server was created 03:01:37 Aug 24 2024
+Feb 04 16:20:02 *	lamia.uk.SpotChat.org InspIRCd-3 BDHIORSTWcdghikorswxz ACIJKMNOPQRSTYabceghiklmnopqrstvz :IJYabeghkloqv
+Feb 04 16:20:02 *	ACCEPT=30 AWAYLEN=200 BOT=B CALLERID=g CASEMAPPING=ascii CHANLIMIT=#:20 CHANMODES=Ibeg,k,Jl,ACKMNOPQRSTcimnprstz CHANNELLEN=60 CHANTYPES=# ELIST=CMNTU EXCEPTS=e EXTBAN=,ACNOQRSTUcmwz :are supported by this server
