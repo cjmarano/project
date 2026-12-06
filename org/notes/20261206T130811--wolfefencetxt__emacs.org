@@ -1,0 +1,39 @@
+#+title:      WolfeFence.txt
+#+date:       [2026-12-06 Sun 13:08]
+#+filetags:   :emacs:
+#+identifier: 20261206T130811
+
+Classic method to find problem in code:
+
+Check values 1/3 way down. Problem is then wither in
+first half or second half.
+
+Repeat on that half, repeat until bug found.
+
+git bisect.
+
+delta debugging.
+
+(same thing, cut the code in half, repeat until problem found)
+
+Git blame.
+
+Git log -S"code you're looking for"
+
+Chesterton's Fence.
+
+Mikado method;
+
+find goal
+
+try change.
+
+breaks? look at errors
+
+revert code then try a change for one of the errors.
+
+repeat until errors resolved.
+
+flame graph.
+
+Parse, don't validate.
