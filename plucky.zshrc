@@ -46,13 +46,6 @@ setopt hist_save_no_dups
 setopt hist_ignore_dups
 setopt hist_find_no_dups
 
-zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
-zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
-zstyle ':completion:*' menu no
-zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
-zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
-
-
 # alias ec="emacsclient -t --socket-name=/run/user/1000/emacs/server"
 alias emacs=/opt/homebrew/Cellar/emacs/31.1_1/bin/emacs
 alias lb='cd ..'
@@ -62,10 +55,9 @@ alias lz='eza -la --time=modified --color=always --icons=always'
 alias ly='eza -lha --color=always --icons=always --group-directories-first'
 alias lx='eza -la --time=modified --color=always --icons=always --group-directories-first'
 alias myip="curl http://ipecho.net/plain; echo"
-alias bu='emacs -q -l ~/project/Prot/init.el &'
-alias ec='/opt/homebrew/Cellar/emacs/31.1_1/bin/emacsclient -n $1'
+#  alias bu='emacs -q -l ~/project/Prot/init.el &'
 alias ez="emacsclient --create-frame $1"
-alias ff='du -a ~/project/ 2>/dev/null | grep -i $1'
+# alias ff='du -a ~/project/ 2>/dev/null | grep -i $1'
 
 # pyenv config
 export PYENV_ROOT="$HOME/.pyenv"
